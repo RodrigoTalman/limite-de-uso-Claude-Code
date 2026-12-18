@@ -1,7 +1,7 @@
-export type Janela = { kind: string; percentUsed: number; resetsAt?: string }
+export type Limites = { cincoHoras: number | null; semana: number | null }
 
 declare module 'claude-code' {
   interface PluginState {
-    'limite-de-uso': { janelas: Janela[] }
+    'limite-de-uso': { limites: Limites }
   }
 }
