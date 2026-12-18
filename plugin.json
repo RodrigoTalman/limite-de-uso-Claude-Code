@@ -1,0 +1,8 @@
+{
+  "name": "limite-de-uso",
+  "version": "0.4.0",
+  "description": "Limite de uso por Rodrigo Talman: barras de bateria acima do campo de mensagem com o que resta do limite diário (5h) e semanal.",
+  "author": { "name": "Rodrigo Talman" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
