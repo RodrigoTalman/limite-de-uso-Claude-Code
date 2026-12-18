@@ -19,7 +19,13 @@ As barras se atualizam sozinhas a cada resposta do Claude e funcionam no termina
 
 ## Como usar
 
-Instale o mod e comece uma conversa. Não há nada para configurar. As barras aparecem depois da primeira resposta do Claude, que é quando o uso é medido.
+No Claude Code, rode:
+
+```
+/plugin install limite-de-uso --marketplace RodrigoTalman/limite-de-uso
+```
+
+Depois comece uma conversa. Não há nada para configurar. As barras aparecem depois da primeira resposta do Claude, que é quando o uso é medido.
 
 ## Requisitos e limites
 

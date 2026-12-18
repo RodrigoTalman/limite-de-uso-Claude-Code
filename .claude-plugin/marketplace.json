@@ -1,0 +1,14 @@
+{
+  "name": "limite-de-uso",
+  "owner": {
+    "name": "Rodrigo Talman"
+  },
+  "description": "Mod limite-de-uso, por Rodrigo Talman.",
+  "plugins": [
+    {
+      "name": "limite-de-uso",
+      "source": "./",
+      "description": "Barras de bateria acima do campo de mensagem com o que resta do limite diário (5h) e semanal."
+    }
+  ]
+}
